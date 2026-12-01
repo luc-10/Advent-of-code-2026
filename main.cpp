@@ -1,0 +1,35 @@
+#include <bits/stdc++.h>
+#include "days.hpp"
+using namespace std;
+
+#define REP(i,a,b) for (ll i=a;i<=b;i++)
+
+int main(int argc, char** argv){
+    //ios_base::sync_with_stdio(false);
+    //cin.tie(NULL);
+
+    if (argc<2 || argc>2){
+        cerr << "Use: " << argv[0] << " <day><Part>\n";
+        return 1;
+    }
+
+    string dayPart = argv[1];
+
+    map<string, function<void()>> m={
+        {"day1", day1},
+        {"day1Part1", day1Part1},
+        {"day1Part2", day1Part2}
+    };
+
+    auto it = m.find(dayPart);
+    if (it==m.end()){
+        cout << "Day not valid: " << dayPart << '\n';
+        return 1;
+    }
+
+    it->second();
+
+
+
+    return 0;
+}
