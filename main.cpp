@@ -18,7 +18,11 @@ int main(int argc, char** argv){
     map<string, function<void()>> m={
         {"day1", day1},
         {"day1Part1", day1Part1},
-        {"day1Part2", day1Part2}
+        {"day1Part2", day1Part2},
+
+        {"day2", day2},
+        {"day2Part1", day2Part1},
+        {"day2Part2", day2Part2}
     };
 
     auto it = m.find(dayPart);

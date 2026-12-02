@@ -10,3 +10,11 @@ inline vector<int> readInts(string path){
     while(in >> x) nums.push_back(x);
     return nums;
 }
+
+inline string readLine(string path){
+    path="inputFiles/"+path;
+    ifstream in(path);
+    string s;
+    getline(in, s);
+    return s;
+}
