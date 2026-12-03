@@ -2,11 +2,9 @@
 #include "days.hpp"
 using namespace std;
 
-#define REP(i,a,b) for (ll i=a;i<=b;i++)
-
 int main(int argc, char** argv){
-    //ios_base::sync_with_stdio(false);
-    //cin.tie(NULL);
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
 
     if (argc<2 || argc>2){
         cerr << "Use: " << argv[0] << " <day><Part>\n";
@@ -22,7 +20,11 @@ int main(int argc, char** argv){
 
         {"day2", day2},
         {"day2Part1", day2Part1},
-        {"day2Part2", day2Part2}
+        {"day2Part2", day2Part2},
+
+        {"day3", day3},
+        {"day3Part1", day3Part1},
+        {"day3Part2", day3Part2}
     };
 
     auto it = m.find(dayPart);

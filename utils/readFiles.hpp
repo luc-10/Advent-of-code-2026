@@ -14,7 +14,16 @@ inline vector<int> readInts(string path){
 inline string readLine(string path){
     path="inputFiles/"+path;
     ifstream in(path);
+    string line;
+    getline(in, line);
+    return line;
+}
+
+inline vector<string> readLines(string path){
+    path="inputFiles/"+path;
+    ifstream in(path);
+    vector<string> lines(0);
     string s;
-    getline(in, s);
-    return s;
+    while (getline(in, s)) lines.push_back(s);
+    return lines;
 }

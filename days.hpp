@@ -1,2 +1,3 @@
 void day1(); void day1Part1(); void day1Part2();
 void day2(); void day2Part1(); void day2Part2();
+void day3(); void day3Part1(); void day3Part2();
