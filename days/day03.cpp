@@ -56,6 +56,7 @@ void day3Part2(){
     int squareCount=0;
     for (int i1=0;i1<n;i1++){
         for(int j1=0;j1<m;j1++){
+            if (mat[i1][j1]!='#') continue;
             for (int i2=0;i2<n;i2++){
                 for (int j2=0;j2<m;j2++){
                     if ((i1!=i2 || j1!=j2) && mat[i1][j1]=='#' && mat[i2][j2]=='#') squareCount+=getSquares(mat, {i1, j1}, {i2, j2});

@@ -1,4 +1,12 @@
-SRC = main.cpp $(wildcard days/*.cpp)
+SRC = $(wildcard *.cpp days/*.cpp)
+OBJ = $(SRC:%.cpp=build/%.o)
 
-run: $(SRC) days.hpp utils/readFiles.hpp
-	g++ -Wall $(SRC) -o run
+run: $(OBJ)
+	g++ $(OBJ) -o run
+
+build/%.o: %.cpp days.hpp utils/readFiles.hpp
+	@mkdir -p $(dir $@)
+	g++ -Wall -O2 -c $< -o $@
+
+clean:
+	rm -rf build run

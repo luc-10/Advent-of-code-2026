@@ -2,3 +2,4 @@
 template.cpp
 *.out
 run
+build
