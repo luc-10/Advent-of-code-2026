@@ -27,3 +27,12 @@ inline vector<string> readLines(string path){
     while (getline(in, s)) lines.push_back(s);
     return lines;
 }
+
+inline vector<string> readWords(string path){
+    path="inputFiles/"+path;
+    ifstream in(path);
+    vector<string> words(0);
+    string s;
+    while(getline(in, s, ' ')) words.push_back(s);
+    return words;
+}
