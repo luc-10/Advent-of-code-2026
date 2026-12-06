@@ -3,8 +3,8 @@
 using namespace std;
 
 int main(int argc, char** argv){
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
+    //ios_base::sync_with_stdio(false);
+    //cin.tie(NULL);
 
     if (argc<2 || argc>2){
         cerr << "Use: " << argv[0] << " <day><Part>\n";
@@ -32,7 +32,11 @@ int main(int argc, char** argv){
 
         {"day5", day5},
         {"day5Part1", day5Part1},
-        {"day5Part2", day5Part2}
+        {"day5Part2", day5Part2},
+
+        {"day6", day6},
+        {"day6Part1", day6Part1},
+        {"day6Part2", day6Part2}
     };
 
     auto it = m.find(dayPart);
