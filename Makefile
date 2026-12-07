@@ -2,7 +2,7 @@ SRC = $(wildcard *.cpp days/*.cpp)
 OBJ = $(SRC:%.cpp=build/%.o)
 
 run: $(OBJ)
-	g++ $(OBJ) -o run
+	g++ $(OBJ) -o run -lz3
 
 build/%.o: %.cpp days.hpp utils/readFiles.hpp
 	@mkdir -p $(dir $@)
