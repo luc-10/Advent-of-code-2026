@@ -7,3 +7,4 @@ void day6(); void day6Part1(); void day6Part2();
 void day7(); void day7Part1(); void day7Part2();
 void day8(); void day8Part1(); void day8Part2();
 void day9(); void day9Part1(); void day9Part2();
+void day10(); void day10Part1(); void day10Part2();
