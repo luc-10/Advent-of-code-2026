@@ -168,7 +168,7 @@ int aStar(vector<string>& mat, vector<vector<int>> & dist){
 
         pos=curr.positions;
         if (curr.dist==0){
-            return curr.steps;search
+            return curr.steps;
         }
         if (visited[pos]) continue;
         visited[pos]=true;
