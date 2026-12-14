@@ -56,7 +56,11 @@ int main(int argc, char** argv){
 
         {"day11", day11},
         {"day11Part1", day11Part1},
-        {"day11Part2", day11Part2}
+        {"day11Part2", day11Part2},
+
+        {"day12", day12},
+        {"day12Part1", day12Part1},
+        {"day12Part2", day12Part2}
     };
 
     auto it = m.find(dayPart);
